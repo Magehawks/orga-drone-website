@@ -1,0 +1,12 @@
+Orga Drone marketing video credits
+
+Demo media: Pixabay Content License (https://pixabay.com/service/license-summary/)
+- swistakens: https://pixabay.com/videos/mountain-landscape-drone-aerial-161528/
+- cwiela: https://pixabay.com/videos/drone-aerial-flyover-forest-34139/
+- newarta: https://pixabay.com/videos/mountain-aerial-view-drone-autumn-33906/
+- Quankawa: https://pixabay.com/videos/aerial-view-drone-mountain-ridge-173735/
+Music: Pixabay cinematic dark underscore or original generated fallback, per pipeline documentation.
+Maps: © OpenStreetMap contributors (https://www.openstreetmap.org/copyright). Coordinates are sanitized demo fixture data.
+Original pipeline license documentation: https://github.com/Magehawks/orga-drone/blob/7d7c7cfaa13304424f0baa518a1e677d4971c52f/marketing/LICENSES.md
+
+Web versions are reduced-resolution copies of the rendered marketing videos. Stock material is not distributed separately.

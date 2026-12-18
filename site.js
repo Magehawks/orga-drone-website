@@ -46,22 +46,6 @@
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
 })();
 
-// The video provider receives no request from this section until an explicit click.
-(() => {
-  const play = document.getElementById('demo-play');
-  if (!play) return;
-  play.addEventListener('click', () => {
-    const frame = document.createElement('iframe');
-    frame.title = 'Orga Drone – From Raw Footage to Finished Video';
-    frame.src = 'https://www.youtube-nocookie.com/embed/VTQaWbFyTe0?autoplay=1';
-    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    frame.allowFullscreen = true;
-    frame.referrerPolicy = 'strict-origin-when-cross-origin';
-    play.replaceWith(frame);
-    frame.focus();
-  });
-})();
-
 // Analytics is opt-in at deployment time. No request is made with an empty endpoint.
 (() => {
   const endpoint = document.querySelector('meta[name="goatcounter-endpoint"]')?.content.trim();
